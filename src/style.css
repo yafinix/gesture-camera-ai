@@ -1,0 +1,39 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  background:#111;
+  color:white;
+  font-family:Arial, Helvetica, sans-serif;
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+
+  min-height:100vh;
+}
+
+.container{
+  text-align:center;
+}
+
+video{
+  width:900px;
+  max-width:95vw;
+
+  border-radius:20px;
+
+  margin-top:20px;
+}
+
+.blur {
+  filter: blur(12px);
+  transition: 0.3s;
+}
+
+#status{
+  margin-top:15px;
+}
